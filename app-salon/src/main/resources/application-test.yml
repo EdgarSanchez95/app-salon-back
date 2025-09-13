@@ -1,0 +1,25 @@
+server:
+    servlet:
+        context-path: /app-salon-back/api/v1
+    port:  8083
+    
+app:
+    allowedOrigins: "http://localhost:4200"
+    allowedMethods: "GET,POST,PUT,DELETE,OPTIONS"
+    allowedHeaders: "*"
+
+spring:
+    application:
+        name: app-salon
+    datasource:
+        url: jdbc:postgresql://localhost:5432/salon_belleza
+        username: postgres
+        password: admin
+        driver-class-name: org.postgresql.Driver
+    jpa:
+        hibernate:
+            ddl-auto: update
+        show-sql: true
+        properties:
+            hibernate:
+                dialect: org.hibernate.dialect.PostgreSQLDialect
